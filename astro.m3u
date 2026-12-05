@@ -14,7 +14,7 @@ https://mvts.live/zes-ria
 #EXTINF:-1 tvg-id="astro193" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRia_2024.png",104 Astro Ria Feed 2
 http://tv.cloudcdn.me/live.ts?channelId=132152&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-id="astro193" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRia_2024.png",109 Astro Ria Feed 3
-https://linears2-playback.astro.com.my/vsg/41P4iS5kTy_IFVQxeDwC3JScXG3EflfQBA7ydDz0AibW4=n3E4/dash-wv/jitp-linearwm/1004/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/417AFKPgEW1rbxEN9-TY6c1zQDySNiJxk79kNfehAxEdU=aLis/dash-wv/jitp-linearwm/1004/default_primary.mpd
 #EXTINF:-1 tvg-id="astro193" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRia_2024.png",109 Astro Ria Feed 4
 https://caonima.898757.xyz/l/_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzABbGvgExeDMcuqf/index.m3u8
 #EXTINF:-1 tvg-id="astro316" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png",105 Astro Prima
@@ -24,7 +24,7 @@ http://caonima.898757.xyz/l/f5cZ_7ws8j43hfcUqerxeBfyzHKZOoy0ByAHc946Zg0P3jMu7nNh
 #EXTINF:-1 tvg-id="astro316" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png",110 Astro Prima Feed 3
 http://tv.cloudcdn.me/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-id="astro316" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png",110 Astro Prima Feed 4
-https://linears2-playback.astro.com.my/vsg/41EAXHQQHi3pSOi2CnhnzspxYOKijfHp8qegwTXllK0aE=Hz3O/dash-wv/jitp-dashisowm/1000/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/4143Np3SNju2epnzsQoiEjpgT0gSOalXQTEOUs7zO02hA=PG79/dash-wv/jitp-linearwm/1000/default_primary.mpd
 #EXTINF:-1 tvg-id="astro315" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroOasis_2024.png",106 Astro Oasis
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2505/default_primary.mpd
 #EXTINF:-1 tvg-id="astro301" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png",108 Astro Citra
@@ -34,7 +34,7 @@ https://caonima.898757.xyz/l/x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI
 #EXTINF:-1 tvg-id="astro301" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png",108 Astro Citra Feed 3
 http://tv.cloudcdn.me/live.ts?channelId=132150&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-id="astro301" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png",108 Astro Citra Feed 4
-https://linears2-playback.astro.com.my/vsg/416aJ3UFWPo5EgKZOhqKI2NUKGyqJJE4V1Nu9D97bfv5Q=L6Qa/dash-wv/jitp-dashisowm/2700/default_primary.mpd
+https://linears2-playback.astro.com.my/vsg/41F8TPxsHbKOzScwkEs1Y7dyy8A1-TrxfLZQyYmspa9V0=9Oxi/dash-wv/jitp-linearwm/2700/default_primary.mpd
 #EXTINF:-1 tvg-id="astro401" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png",112 Astro Rania
 https://mvts.live/zes-rania
 #EXTINF:-1 tvg-id="astro401" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png",112 Astro Rania Feed 2
@@ -303,6 +303,8 @@ http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:0
 https://linearjitp-playback.astro.com.my/dash-wv/linear/1600/default_primary.mpd
 #EXTINF:-1 tvg-id="astro621" group-title="Sports" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Sukan_RTM_TVGuide.png",806 Sukan+
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5212/default_primary.mpd
+#EXTINF:-1 tvg-id="807.astro" group-title="Sports" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png",807 Astro Premier League (Backup)
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5118/default_primary.mpd
 #EXTINF:-1 tvg-id="astro568" group-title="Sports" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague4_2024.png",808 Astro Premier League 4
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5111/default_primary.mpd
 #EXTINF:-1 tvg-id="astro570" group-title="Sports" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague5_2024.png",809 Astro Premier League 5
@@ -314,17 +316,17 @@ http://tv.cloudcdn.me/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:07:07
 #EXTINF:-1 tvg-id="astro543" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroGrandstand_2024.png" group-title="Sports",810 Astro Grandstand Feed 3
 https://caonima.898757.xyz/l/GZb_Cg0zWT9N-9Bawx9_uBxhdtULp0_Q3RY4YwqW84ozsivHAkuYoVTN93zBAaci/index.m3u8
 #EXTINF:-1 tvg-id="astro536" group-title="Sports" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png",811 Astro Premier League
-https://linears2-playback.astro.com.my/vsg/41WLMm0zq-jWl6DrT7-x4OJKpnbOuSR_0NO-sFpz-dr5s=mmYi/dash-wv/jitp-dashisowm/601/default_primary.mpd
+https://linearjitp-playback.astro.com.my/dash-wv/linear/601/default_primary.mpd
 #EXTINF:-1 tvg-id="astro536" group-title="Sports" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png",811 Astro Premier League Feed 2
-http://4kgood.org:80/live/moussa2024_692087/i4qwNfPg/1163684.m3u8
+http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 tvg-id="astro536" group-title="Sports" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png",811 Astro Premier League Feed 3
-https://caonima.898757.xyz/l/q6lm-x2ktue5_nD7dKn0meftPcbvr97hQ4GQB7YzocKcXbPRQPriK2Yo3V9EWXqv/index.m3u8
+http://4kgood.org:80/live/02928783542314069898/e7ur9j3aha/1775975.m3u8
 #EXTINF:-1 tvg-id="astro536" group-title="Sports" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png",811 Astro Premier League Feed 4
 https://bozzku.xyz/victus/4996/AstPremierLeague1.mpd
 #EXTINF:-1 tvg-id="astro537" group-title="Sports" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png",812 Astro Premier League 2
-https://linears2-playback.astro.com.my/vsg/41jQbIh-i8fnaWyHm4xhMJ18mTdRj6bkV4XKqOXHTG3f0=I7u-/dash-wv/jitp-dashisowm/2104/default_primary.mpd
+https://linearjitp-playback.astro.com.my/dash-wv/linear/2104/default_primary.mpd
 #EXTINF:-1 tvg-id="astro537" group-title="Sports" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png",812 Astro Premier League 2 Feed 2
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34534
+http://4kgood.org:80/live/02928783542314069898/e7ur9j3aha/1163986.m3u8
 #EXTINF:-1 tvg-id="astro537" group-title="Sports" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png",812 Astro Premier League 2 Feed 3
 http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-id="astro537" group-title="Sports" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png",812 Astro Premier League 2 Feed 4
@@ -487,13 +489,13 @@ https://8.fast.hidns.vip/163189/lhdy
 https://a28dc5e3f24c4a8da3a67c68be729c2c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-59-HIYAH-PLEX/mt/plex/59/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="AstroFirst" group-title="PPV" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",827 Astro First (PPV)
 http://iptv12k.com:35461/m260807962950028/111111/13562
-#EXTINF:-1 tvg-id="Lifestyle.my" group-title="Astro" tvg-logo="https://i.ibb.co/ymB0zrGW/Lifestyle.png",901 Lifestyle
+#EXTINF:-1 tvg-id="Lifestyle.my" group-title="Astro" tvg-logo="https://i.ibb.co/pBTx20hm/Lifestyle.png",901 Lifestyle
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_10/dash.mpd
-#EXTINF:-1 tvg-id="Local.my" group-title="Astro" tvg-logo="https://i.ibb.co/nN95xLMg/Local.png",902 Local
+#EXTINF:-1 tvg-id="Local.my" group-title="Astro" tvg-logo="https://i.ibb.co/MDFGz7vf/Local.png",902 Local
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_9/dash.mpd
-#EXTINF:-1 tvg-id="Asian.my" group-title="Astro" tvg-logo="https://i.ibb.co/bDttQhh/Asian.png",903 Asian
+#EXTINF:-1 tvg-id="Asian.my" group-title="Astro" tvg-logo="https://i.ibb.co/6cYv1cxg/Asian.png",903 Asian
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_8/dash.mpd
-#EXTINF:-1 tvg-id="Movies.my" group-title="Movies" tvg-logo="https://i.ibb.co/rGPGVFgD/Movies.png",904 Movies
+#EXTINF:-1 tvg-id="Movies.my" group-title="Movies" tvg-logo="https://i.ibb.co/DDgNfR2T/Movies.png",904 Movies
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_11/dash.mpd
 #EXTINF:-1  tvg-id="97098" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&Quality=85&ImageId='6318760'&EntityType='Item'&EntityId='97098'&Width=356&Height=250" group-title="Mediacorp SG", Channel 5
 https://tglmp02.akamaized.net/out/v1/a32e566460eb41ce9295b9c45fe25825/manifest.mpd

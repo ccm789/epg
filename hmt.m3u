@@ -87,10 +87,6 @@ http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/playlist.m3u8
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="410316" tvg-name="TRT Muzik" group-title="土耳其",TRT Muzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Number One" group-title="土耳其",Number One
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Number One Ask" group-title="土耳其",Number One Ask
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Number One Damar" group-title="土耳其",Number One Damar
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
 #EXTINF:-1 tvg-id="410284" tvg-name="Moviesphere" group-title="奥地利",Moviesphere
@@ -219,3 +215,17 @@ http://50.7.233.114:8278/ttvzhonghe/playlist.m3u8
 http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="東森財經新聞 ETTV Business" tvg-name="東森財經新聞 ETTV Business" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%A3%AE%E8%B2%A1%E7%B6%93%E6%96%B0%E8%81%9E%20ETTV%20Business.png" group-title="台湾",東森財經新聞 ETTV Business
 http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
+#EXTINF:-1 tvg-id="TVB J2" tvg-name="TVB J2" tvg-logo="https://epg.112114.xyz/logo/TVB%20J2.png" group-title="香港",TVB J2
+https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
+#EXTINF:-1 tvg-id="TVBE" tvg-name="TVBE" tvg-logo="https://epg.112114.xyz/logo/TVBE.png" group-title="香港",TVBE
+https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
+#EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" tvg-logo="https://epg.112114.xyz/logo/TVBS%E4%BA%9A%E6%B4%B2.png" group-title="香港",TVBS亚洲
+https://hrtv.118138.xyz/hr/VFZCU-S6mua0sg.m3u8
+#EXTINF:-1 tvg-id="TVB娱乐新闻" tvg-name="TVB娱乐新闻" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%A8%B1%E4%B9%90%E6%96%B0%E9%97%BB.png" group-title="香港",TVB娱乐新闻
+https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="TVB少儿" tvg-name="TVB少儿" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%B0%91%E5%84%BF.png" group-title="香港",TVB少儿
+https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="台湾",凤凰中文
+https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="台湾",凤凰资讯
+https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8

@@ -137,81 +137,25 @@ https://globallive.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
 https://globallive.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV1港澳版" tvg-name="CCTV1港澳版" tvg-logo="https://epg.112114.xyz/logo/CCTV1%E6%B8%AF%E6%BE%B3%E7%89%88.png" group-title="澳门",CCTV1港澳版
 https://globallive.tdm.com.mo/cgtn/cgtn71/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBS HD" tvg-name="TVBS HD" tvg-logo="https://epg.112114.xyz/logo/TVBS%20HD.png" group-title="香港",TVBS HD
-http://50.7.233.114:8278/tvbs/playlist.m3u8
-#EXTINF:-1 tvg-id="中天娱乐 CTI Entertaiment" tvg-name="中天娱乐 CTI Entertaiment" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E5%A8%B1%E4%B9%90%20CTI%20Entertaiment.png" group-title="台湾",中天娱乐 CTI Entertaiment
-http://50.7.233.114:8278/ctient/playlist.m3u8
-#EXTINF:-1 tvg-id="中天综合 CTI Metro" tvg-name="中天综合 CTI Metro" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E7%BB%BC%E5%90%88%20CTI%20Metro.png" group-title="台湾",中天综合 CTI Metro
-http://50.7.233.114:8278/ctizhonghe/playlist.m3u8
-#EXTINF:-1 tvg-id="中天亚洲台" tvg-name="中天亚洲台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E4%BA%9A%E6%B4%B2%E5%8F%B0.png" group-title="台湾",中天亚洲台
-http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="民视 HD" tvg-name="民视 HD" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86%20HD.png" group-title="台湾",民视 HD
-http://50.7.233.114:8278/ftvhd_taiwan/playlist.m3u8
-#EXTINF:-1 tvg-id="民视台湾台" tvg-name="民视台湾台" tvg-logo="https://epg.112114.xyz/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="台湾",民视台湾台
-http://50.7.233.114:8278/ftvtaiwan_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="八大戏剧 GTV Drama" tvg-name="八大戏剧 GTV Drama" tvg-logo="https://epg.112114.xyz/logo/%E5%85%AB%E5%A4%A7%E6%88%8F%E5%89%A7%20GTV%20Drama.png" group-title="台湾",八大戏剧 GTV Drama
-http://50.7.233.114:8278/badadrama/playlist.m3u8
-#EXTINF:-1 tvg-id="三立台湾 Sanli Taiwan" tvg-name="三立台湾 Sanli Taiwan" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE%20Sanli%20Taiwan.png" group-title="台湾",三立台湾 Sanli Taiwan
-http://50.7.233.114:8278/sanlitaiwan/playlist.m3u8
-#EXTINF:-1 tvg-id="龙华戏剧 Lunghua Drama" tvg-name="龙华戏剧 Lunghua Drama" tvg-logo="https://epg.112114.xyz/logo/%E9%BE%99%E5%8D%8E%E6%88%8F%E5%89%A7%20Lunghua%20Drama.png" group-title="台湾",龙华戏剧 Lunghua Drama
-http://50.7.233.114:8278/lunghuaxiju_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="年代新闻" tvg-name="年代新闻" tvg-logo="https://epg.112114.xyz/logo/%E5%B9%B4%E4%BB%A3%E6%96%B0%E9%97%BB.png" group-title="台湾",年代新闻
-http://50.7.233.114:8278/niandainews_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="台湾",纬来电影台
-http://50.7.233.114:8278/videolandmovie/playlist.m3u8
-#EXTINF:-1 tvg-id="纬来体育台" tvg-name="纬来体育台" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E4%BD%93%E8%82%B2%E5%8F%B0.png" group-title="台湾",纬来体育台
-http://50.7.233.114:8278/videolandsport/playlist.m3u8
-#EXTINF:-1 tvg-id="纬来综合台" tvg-name="纬来综合台" tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="台湾",纬来综合台
-http://50.7.233.114:8278/videolandzonghe/playlist.m3u8
-#EXTINF:-1 tvg-id="好消息 2" tvg-name="好消息 2" tvg-logo="https://epg.112114.xyz/logo/%E5%A5%BD%E6%B6%88%E6%81%AF%202.png" group-title="台湾",好消息 2
-http://50.7.233.114:8278/good2_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="亚洲美食" tvg-name="亚洲美食" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%9A%E6%B4%B2%E7%BE%8E%E9%A3%9F.png" group-title="台湾",亚洲美食
-http://50.7.233.114:8278/afc_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="亚洲旅游 TLC Asia" tvg-name="亚洲旅游 TLC Asia" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%9A%E6%B4%B2%E6%97%85%E6%B8%B8%20TLC%20Asia.png" group-title="台湾",亚洲旅游 TLC Asia
-http://50.7.233.114:8278/tlc_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="博斯运动 1" tvg-name="博斯运动 1" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E8%BF%90%E5%8A%A8%201.png" group-title="台湾",博斯运动 1
-http://50.7.233.114:8278/bosisport1_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="东森洋片 ETTV Western" tvg-name="东森洋片 ETTV Western" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E6%B4%8B%E7%89%87%20ETTV%20Western.png" group-title="台湾",东森洋片 ETTV Western
-http://50.7.233.114:8278/ettvwestern/playlist.m3u8
-#EXTINF:-1 tvg-id="博斯无限" tvg-name="博斯无限" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E6%97%A0%E9%99%90.png" group-title="台湾",博斯无限
-http://50.7.233.114:8278/bosiunlimited_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="靖天卡通台" tvg-name="靖天卡通台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="台湾",靖天卡通台
-http://50.7.233.114:8278/jingtiancartoon_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="东森幼幼 Yoyo TV" tvg-name="东森幼幼 Yoyo TV" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%A3%AE%E5%B9%BC%E5%B9%BC%20Yoyo%20TV.png" group-title="台湾",东森幼幼 Yoyo TV
-http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" tvg-logo="https://epg.112114.xyz/logo/%E7%BE%8E%E4%BA%9A%E7%94%B5%E5%BD%B1.png" group-title="香港",美亚电影
-http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="爱尔达戏剧台" tvg-name="爱尔达戏剧台" tvg-logo="https://epg.112114.xyz/logo/%E7%88%B1%E5%B0%94%E8%BE%BE%E6%88%8F%E5%89%A7%E5%8F%B0.png" group-title="台湾",爱尔达戏剧台
-http://50.7.233.114:8278/eltadrama_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="中天新聞 CTI News" tvg-name="中天新聞 CTI News" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E8%81%9E%20CTI%20News.png" group-title="台湾",中天新聞 CTI News
-http://50.7.233.114:8278/ctinews/playlist.m3u8
-#EXTINF:-1 tvg-id="非凡新聞台" tvg-name="非凡新聞台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%9E%E5%87%A1%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台湾",非凡新聞台
-http://50.7.233.114:8278/feifannews_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="Elta体育1台" tvg-name="Elta体育1台" tvg-logo="https://epg.112114.xyz/logo/Elta%E4%BD%93%E8%82%B21%E5%8F%B0.png" group-title="台湾",Elta体育1台
-http://50.7.233.114:8278/eltasport1_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="博斯高球2 HD" tvg-name="博斯高球2 HD" tvg-logo="https://epg.112114.xyz/logo/%E5%8D%9A%E6%96%AF%E9%AB%98%E7%90%832%20HD.png" group-title="台湾",博斯高球2 HD
-http://50.7.233.114:8278/bosigolf2_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="寰宇新聞台" tvg-name="寰宇新聞台" tvg-logo="https://epg.112114.xyz/logo/%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台湾",寰宇新聞台
-http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="中視新聞台" tvg-name="中視新聞台" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="台湾",中視新聞台
-http://50.7.233.114:8278/zhongshinews_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="DAZN 1" tvg-name="DAZN 1" tvg-logo="https://epg.112114.xyz/logo/DAZN%201.png" group-title="台湾",DAZN 1
-http://50.7.233.114:8278/dazn1_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="动物星球" tvg-name="动物星球" tvg-logo="https://epg.112114.xyz/logo/%E5%8A%A8%E7%89%A9%E6%98%9F%E7%90%83.png" group-title="台湾",动物星球
-http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-name="港台电视31" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="香港",港台电视31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-name="港台电视31" tvg-logo="" group-title="香港",港台电视31
 https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="台湾",翡翠台
 https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
-#EXTINF:-1 tvg-id="台视综合台" tvg-name="台视综合台" tvg-logo="https://epg.112114.xyz/logo/%E5%8F%B0%E8%A7%86%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="台湾",台视综合台
-http://50.7.233.114:8278/ttvzhonghe/playlist.m3u8
-#EXTINF:-1 tvg-id="Elta體育2台" tvg-name="Elta體育2台" tvg-logo="https://epg.112114.xyz/logo/Elta%E9%AB%94%E8%82%B22%E5%8F%B0.png" group-title="台湾",Elta體育2台
-http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
-#EXTINF:-1 tvg-id="東森財經新聞 ETTV Business" tvg-name="東森財經新聞 ETTV Business" tvg-logo="https://epg.112114.xyz/logo/%E6%9D%B1%E6%A3%AE%E8%B2%A1%E7%B6%93%E6%96%B0%E8%81%9E%20ETTV%20Business.png" group-title="台湾",東森財經新聞 ETTV Business
-http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="TVB J2" tvg-name="TVB J2" tvg-logo="https://epg.112114.xyz/logo/TVB%20J2.png" group-title="香港",TVB J2
 https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="台湾",凤凰资讯
 https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
+#EXTINF:-1 tvg-id="TVB 功夫粤" tvg-name="TVB 功夫粤" tvg-logo="https://epg.112114.xyz/logo/TVB%20%E5%8A%9F%E5%A4%AB%E7%B2%A4.png" group-title="香港",TVB 功夫粤
+https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
+#EXTINF:-1 tvg-id="TVBE" tvg-name="TVBE" tvg-logo="https://epg.112114.xyz/logo/TVBE.png" group-title="香港",TVBE
+https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
+#EXTINF:-1 tvg-id="TVB娱乐新闻" tvg-name="TVB娱乐新闻" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%A8%B1%E4%B9%90%E6%96%B0%E9%97%BB.png" group-title="香港",TVB娱乐新闻
+https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="TVB少儿" tvg-name="TVB少儿" tvg-logo="https://epg.112114.xyz/logo/TVB%E5%B0%91%E5%84%BF.png" group-title="香港",TVB少儿
+https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
+#EXTINF:-1 tvg-id="TVB无线新闻" tvg-name="TVB无线新闻" tvg-logo="https://epg.112114.xyz/logo/TVB%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="香港",TVB无线新闻
+https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://epg.112114.xyz/logo/VIUTV.png" group-title="香港",VIUTV
+https://hrtv.118138.xyz/hr/VklVVFY.m3u8

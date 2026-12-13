@@ -102,8 +102,6 @@ https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CG
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 group-title="台湾·综合生活" tvg-id="s_TVBS ASIA" tvg-name="TVBS ASIA",TVBS-Asia
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="唯心電視台 WXTV" tvg-name="唯心電視台 WXTV" group-title="台湾·综合生活",唯心電視台 WXTV
-https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 group-title="台湾·MOD扩展",==== MOD扩展 ====
 #EXTINF:-1 tvg-id="MOD未名台·004" tvg-name="MOD未名台·004" group-title="台湾·MOD扩展",MOD未名台·004
 http://1.170.136.51:8022/udp/230.1.2.4:11111

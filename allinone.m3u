@@ -79,8 +79,6 @@ http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 http://120.234.44.98:18180/TV00000000000000000009@HHZT
 #EXTINF:-1 group-title="港澳台",唯心電視
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-#EXTINF:-1 group-title="港澳台",明珠台(备用1)
-http://120.198.86.186:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="港澳台",民视新闻
 http://211.72.174.95:8117/0.ts
 #EXTINF:-1 group-title="港澳台",民视高清
